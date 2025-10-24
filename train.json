@@ -1,0 +1,82 @@
+[
+  {
+    "text": "The food was great but the service was poor.",
+    "aspects": [[4, 8], [27, 34]],
+    "opinions": [[[13, 18]], [[39, 43]]]
+  },
+  {
+    "text": "The food was bad but the staff were friendly.",
+    "aspects": [[4, 8], [23, 28]],
+    "opinions": [[[9, 12]], [[34, 42]]]
+  },
+  {
+    "text": "The ambience was amazing but the waiter was rude.",
+    "aspects": [[4, 12], [31, 37]],
+    "opinions": [[[17, 24]], [[42, 46]]]
+  },
+  {
+    "text": "Service was excellent and the dessert was awful.",
+    "aspects": [[0, 7], [27, 34]],
+    "opinions": [[[12, 21]], [[40, 45]]]
+  },
+  {
+    "text": "The pizza was delicious but the ambience was noisy.",
+    "aspects": [[4, 9], [29, 37]],
+    "opinions": [[[13, 22]], [[42, 47]]]
+  },
+  {
+    "text": "The drinks were refreshing and the staff was polite.",
+    "aspects": [[4, 10], [29, 34]],
+    "opinions": [[[16, 27]], [[39, 45]]]
+  },
+  {
+    "text": "The coffee was too bitter but the cake was sweet.",
+    "aspects": [[4, 10], [30, 34]],
+    "opinions": [[[19, 25]], [[39, 44]]]
+  },
+  {
+    "text": "The laptop is fast but the battery is terrible.",
+    "aspects": [[4, 10], [31, 38]],
+    "opinions": [[[14, 18]], [[42, 50]]]
+  },
+  {
+    "text": "The phone screen is bright but the camera is dull.",
+    "aspects": [[10, 16], [39, 45]],
+    "opinions": [[[20, 26]], [[49, 53]]]
+  },
+  {
+    "text": "The room was clean and the bed was comfortable.",
+    "aspects": [[4, 8], [28, 31]],
+    "opinions": [[[13, 18]], [[36, 47]]]
+  },
+  {
+    "text": "The service was okay but the ambience was wonderful.",
+    "aspects": [[4, 11], [31, 39]],
+    "opinions": [[[16, 20]], [[44, 53]]]
+  },
+  {
+    "text": "The restaurant had good lighting and friendly staff.",
+    "aspects": [[16, 24], [39, 44]],
+    "opinions": [[[9, 13]], [[29, 37]]]
+  },
+  {
+    "text": "The burger was juicy and the fries were crispy.",
+    "aspects": [[4, 10], [28, 33]],
+    "opinions": [[[15, 20]], [[39, 45]]]
+  },
+  {
+    "text": "The pasta was bland but the sauce was tasty.",
+    "aspects": [[4, 9], [30, 35]],
+    "opinions": [[[14, 19]], [[40, 45]]]
+  },
+  {
+    "text": "The staff was rude but the manager apologized.",
+    "aspects": [[4, 9], [28, 35]],
+    "opinions": [[[14, 18]], [[36, 47]]]
+  },
+  {
+    "text": "The soup was hot and the bread was fresh.",
+    "aspects": [[4, 8], [26, 31]],
+    "opinions": [[[13, 16]], [[36, 41]]]
+  }
+]
